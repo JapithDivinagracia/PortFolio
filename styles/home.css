@@ -1,0 +1,462 @@
+
+/* ==========================================
+   JCD PERSONAL PORTFOLIO
+   HOME PAGE STYLESHEET
+   RED THEME
+   File: styles/home.css
+========================================== */
+
+
+/* =========================
+   GENERAL SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #4b0712;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+}
+
+
+/* =========================
+   NAVIGATION BAR
+========================= */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    background: rgba(65, 5, 15, 0.96);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+}
+
+.logo {
+    color: #ffffff;
+    font-size: 25px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: #ffd5dc;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #ffffff;
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero-section {
+    min-height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 80px 8%;
+    text-align: center;
+    background: linear-gradient(135deg, #650b1b, #9e102b, #4b0712);
+}
+
+.hero-content {
+    max-width: 850px;
+}
+
+.welcome-label,
+.section-label {
+    color: #ffb2c0;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.hero-content h1 {
+    color: #ffffff;
+    font-size: clamp(35px, 6vw, 65px);
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.gradient-text,
+.section-heading h2 span {
+    background: linear-gradient(90deg, #ffffff, #ff9bad);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.welcome-description {
+    max-width: 600px;
+    margin: 0 auto 30px;
+    color: #ffe0e5;
+    line-height: 1.8;
+}
+
+.primary-btn {
+    display: inline-block;
+    padding: 14px 25px;
+    background: #ffffff;
+    color: #8b0b25;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    transform: translateY(-4px);
+    background: #ffdce3;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+}
+
+
+/* =========================
+   SECTION GENERAL DESIGN
+========================= */
+
+.about-section,
+.content-section {
+    max-width: 1150px;
+    margin: auto;
+    padding: 90px 5%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-size: clamp(30px, 4vw, 42px);
+    color: #ffffff;
+}
+
+
+/* =========================
+   ABOUT ME SECTION
+========================= */
+
+.about-card {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 45px;
+    padding: 40px;
+    background: #710d20;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(30, 0, 0, 0.2);
+}
+
+.profile-image-container {
+    flex-shrink: 0;
+    width: 230px;
+    height: 230px;
+    padding: 6px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #ffffff, #ff9bad);
+    box-shadow: 0 0 35px rgba(255, 255, 255, 0.18);
+}
+
+.profile-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    border: 4px solid #710d20;
+}
+
+.about-content {
+    flex: 1;
+}
+
+.about-content h3 {
+    color: #ffbdca;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.about-content h4 {
+    color: #ffffff;
+    font-size: 27px;
+    margin-bottom: 18px;
+}
+
+.about-content p {
+    color: #ffe2e7;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.personal-details {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.personal-details p {
+    margin-bottom: 10px;
+}
+
+.personal-details strong {
+    color: #ffffff;
+}
+
+
+/* =========================
+   EDUCATION AND INFO CARDS
+========================= */
+
+.info-card {
+    padding: 30px;
+    background: #710d20;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 14px;
+    transition: 0.3s;
+    box-shadow: 0 10px 25px rgba(30, 0, 0, 0.16);
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    background: #850e27;
+    border-color: rgba(255, 255, 255, 0.4);
+}
+
+.info-card h3 {
+    color: #ffffff;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.info-card p {
+    color: #ffe2e7;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+.info-card strong {
+    color: #ffffff;
+}
+
+.education-level {
+    color: #ffb2c0 !important;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.current-status {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 7px 12px;
+    background: #ffffff;
+    color: #850e27 !important;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+
+/* =========================
+   SKILLS AND HOBBIES
+========================= */
+
+.cards-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
+.contact-section {
+    text-align: center;
+}
+
+.contact-section > p {
+    max-width: 600px;
+    margin: 0 auto 25px;
+    color: #ffe2e7;
+    line-height: 1.8;
+}
+
+
+/* =========================
+   SOCIAL MEDIA POPUP
+========================= */
+
+.social-popup {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background: rgba(35, 0, 8, 0.85);
+}
+
+.social-popup-content {
+    position: relative;
+    width: 100%;
+    max-width: 350px;
+    padding: 35px;
+    background: #710d20;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 15px;
+    text-align: center;
+}
+
+.social-popup-content h2 {
+    color: #ffffff;
+    margin-bottom: 25px;
+}
+
+.social-popup-content a {
+    display: block;
+    padding: 12px;
+    margin-bottom: 10px;
+    background: #8b1530;
+    border-radius: 7px;
+    color: #ffffff;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-popup-content a:hover {
+    background: #a91a3b;
+}
+
+.close-popup {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    background: none;
+    border: none;
+    color: #ffffff;
+    font-size: 28px;
+    cursor: pointer;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    padding: 25px 5%;
+    background: #39040d;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    text-align: center;
+}
+
+.footer p {
+    color: #ffd5dc;
+    font-size: 13px;
+}
+
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 850px) {
+
+    .nav-container {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .about-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .personal-details {
+        text-align: left;
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .hero-section {
+        min-height: 75vh;
+        padding: 60px 6%;
+    }
+
+    .about-section,
+    .content-section {
+        padding: 65px 6%;
+    }
+
+    .about-card {
+        padding: 25px 20px;
+    }
+
+    .profile-image-container {
+        width: 190px;
+        height: 190px;
+    }
+
+    .cards-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+}

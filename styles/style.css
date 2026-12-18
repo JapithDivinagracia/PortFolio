@@ -46,13 +46,13 @@ button {
 ========================= */
 
 .glow {
-    position: absolute;
+    position: fixed;
     width: 450px;
     height: 450px;
     filter: blur(140px);
     opacity: 0.22;
     pointer-events: none;
-    z-index: -1;
+    z-index: 0;
 }
 
 .glow-one {
@@ -63,8 +63,141 @@ button {
 
 .glow-two {
     background: #FF6B75;
-    top: 700px;
+    top: 50%;
     right: -200px;
+}
+
+
+/* =========================
+   INTRODUCTION / WELCOME PAGE
+========================= */
+
+/* Make the welcome page fill the entire screen */
+.welcome-screen {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    min-height: 100vh;
+    min-height: 100svh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 60px 25px;
+    text-align: center;
+}
+
+/* Main container for all introduction content */
+.welcome-content {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 28px;
+}
+
+/* Small portfolio label */
+.welcome-label {
+    display: inline-block;
+    color: #F2B8A2;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 5px;
+    line-height: 1.5;
+}
+
+/* Main welcome heading */
+.welcome-content h1 {
+    width: 100%;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(38px, 6vw, 76px);
+    font-weight: 700;
+    line-height: 1.18;
+    letter-spacing: -3px;
+    color: #FFF4E8;
+
+    overflow-wrap: break-word;
+}
+
+/* Highlighted name */
+.gradient-text {
+    background: linear-gradient(
+        90deg,
+        #FF6B75,
+        #F2B8A2,
+        #FFF4E8
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+/* Welcome paragraph */
+.welcome-description {
+    max-width: 620px;
+    width: 100%;
+
+    color: #E8D5D0;
+    font-size: 15px;
+    line-height: 1.9;
+    font-weight: 400;
+
+    margin: 0 auto;
+}
+
+/* Enter portfolio button */
+.welcome-content .primary-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 16px 30px;
+    margin-top: 5px;
+
+    border: none;
+    border-radius: 50px;
+
+    background: linear-gradient(90deg, #B51F36, #E83E59);
+    color: #FFF4E8;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    transition: 0.3s ease;
+}
+
+.welcome-content .primary-btn:hover {
+    background: linear-gradient(90deg, #D82D49, #FF6B75);
+    transform: translateY(-4px);
+
+    box-shadow: 0 8px 30px rgba(181, 31, 54, 0.35);
+}
+
+/* Bottom information */
+.welcome-footer {
+    width: 100%;
+    max-width: 650px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 15px;
+    margin-top: 65px;
+    padding-top: 20px;
+
+    border-top: 1px solid rgba(181, 31, 54, 0.30);
+
+    color: #C9A7A5;
+    font-size: 10px;
+    letter-spacing: 2px;
 }
 
 
@@ -125,7 +258,6 @@ button {
 
 /* =========================
    HERO SECTION
-   TEXT ONLY / NO IMAGE
 ========================= */
 
 .hero {
@@ -168,13 +300,6 @@ button {
     letter-spacing: -3px;
     margin: 25px 0;
     color: #FFF4E8;
-}
-
-.gradient-text {
-    background: linear-gradient(90deg, #FF6B75, #F2B8A2, #FFF4E8);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
 }
 
 .hero-description {
@@ -841,8 +966,39 @@ footer a:hover {
 }
 
 
+/* =========================
+   TABLET AND MOBILE
+========================= */
+
 @media (max-width: 700px) {
 
+    /* Welcome page adjustments */
+    .welcome-screen {
+        padding: 45px 22px;
+    }
+
+    .welcome-content {
+        gap: 23px;
+    }
+
+    .welcome-content h1 {
+        font-size: clamp(36px, 9vw, 52px);
+        letter-spacing: -2px;
+        line-height: 1.2;
+    }
+
+    .welcome-description {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .welcome-footer {
+        margin-top: 40px;
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    /* Existing portfolio adjustments */
     .navbar {
         padding: 22px;
     }
@@ -944,9 +1100,32 @@ footer a:hover {
 }
 
 
-/* SOCIAL POPUP MOBILE */
+/* =========================
+   SMALL MOBILE SCREENS
+========================= */
 
 @media (max-width: 500px) {
+
+    .welcome-label {
+        font-size: 9px;
+        letter-spacing: 3px;
+    }
+
+    .welcome-content h1 {
+        font-size: 37px;
+        letter-spacing: -1.5px;
+    }
+
+    .welcome-content .primary-btn {
+        padding: 14px 25px;
+    }
+
+    .welcome-footer {
+        flex-direction: column;
+        justify-content: center;
+        gap: 12px;
+        margin-top: 30px;
+    }
 
     .social-popup-content {
         padding: 30px 22px;

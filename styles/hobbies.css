@@ -1,0 +1,322 @@
+
+/* =========================
+   HOBBIES PAGE DESIGN
+   This file controls the appearance
+   of the separate Hobbies page.
+========================= */
+
+/* GENERAL SETTINGS */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.nav-links a.active {
+    color: #ff526f;
+}
+
+/* =========================
+   HOBBIES INTRODUCTION
+========================= */
+
+.hobbies-hero {
+    width: 100%;
+    min-height: 380px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 80px 8% 50px;
+}
+
+.hobbies-hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    font-weight: 700;
+
+    margin: 15px 0;
+
+    color: #ffffff;
+}
+
+.hobbies-hero h1 span {
+    color: #ff526f;
+}
+
+.hobbies-description {
+    max-width: 650px;
+
+    color: #d5c2c6;
+
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* =========================
+   HOBBIES SECTION
+========================= */
+
+.hobbies-section {
+    width: 100%;
+    max-width: 1200px;
+
+    margin: auto;
+
+    padding: 40px 6% 100px;
+}
+
+/* SECTION HEADING */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    color: #ffffff;
+    font-size: 38px;
+    margin-top: 10px;
+}
+
+.section-heading h2 span {
+    color: #ff526f;
+}
+
+/* =========================
+   HOBBIES GRID
+========================= */
+
+.hobbies-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+}
+
+/* =========================
+   HOBBY CARD DESIGN
+========================= */
+
+.hobby-card {
+    min-height: 300px;
+
+    padding: 30px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    background: linear-gradient(
+        145deg,
+        rgba(113, 13, 32, 0.95),
+        rgba(55, 5, 15, 0.95)
+    );
+
+    border: 1px solid rgba(255, 82, 111, 0.2);
+
+    border-radius: 18px;
+
+    transition: 0.3s ease;
+}
+
+/* Card hover animation */
+
+.hobby-card:hover {
+    transform: translateY(-8px);
+
+    border-color: #ff526f;
+
+    box-shadow: 0 12px 35px rgba(255, 40, 80, 0.15);
+}
+
+/* HOBBY ICON */
+
+.hobby-icon {
+    width: 65px;
+    height: 65px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: rgba(255, 82, 111, 0.12);
+
+    border: 1px solid rgba(255, 82, 111, 0.25);
+
+    border-radius: 15px;
+
+    font-size: 30px;
+
+    margin-bottom: 25px;
+}
+
+/* HOBBY CATEGORY */
+
+.hobby-number {
+    color: #ff8296;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 12px;
+}
+
+/* HOBBY TITLE */
+
+.hobby-card h3 {
+    color: #ffffff;
+
+    font-size: 21px;
+
+    margin-bottom: 15px;
+}
+
+/* HOBBY DESCRIPTION */
+
+.hobby-card p:not(.hobby-number) {
+    color: #d5c2c6;
+
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* HOBBY LINKS */
+
+.hobby-link {
+    display: inline-block;
+
+    margin-top: 20px;
+
+    color: #ff8296;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    text-decoration: none;
+
+    transition: 0.3s ease;
+}
+
+.hobby-link:hover {
+    color: #ffffff;
+    transform: translateX(5px);
+}
+
+/* =========================
+   CLOSING MESSAGE
+========================= */
+
+.hobbies-message {
+    max-width: 850px;
+
+    margin: 0 auto;
+
+    padding: 50px 6% 100px;
+
+    text-align: center;
+}
+
+.hobbies-message h2 {
+    color: #ffffff;
+
+    font-size: 32px;
+
+    margin-bottom: 18px;
+}
+
+.hobbies-message h2 span {
+    color: #ff526f;
+}
+
+.hobbies-message p {
+    color: #d5c2c6;
+
+    font-size: 15px;
+    line-height: 1.8;
+
+    margin-bottom: 30px;
+}
+
+/* BACK TO HOME BUTTON */
+
+.back-home-btn {
+    display: inline-block;
+
+    padding: 13px 25px;
+
+    background: #850e27;
+
+    color: #ffffff;
+
+    border: 1px solid #ff526f;
+
+    border-radius: 8px;
+
+    text-decoration: none;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition: 0.3s ease;
+}
+
+.back-home-btn:hover {
+    background: #ff526f;
+    transform: translateY(-3px);
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+   For tablets and phones
+========================= */
+
+@media (max-width: 900px) {
+
+    .hobbies-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .hobbies-hero {
+        min-height: 320px;
+        padding: 60px 7% 35px;
+    }
+
+    .hobbies-hero h1 {
+        font-size: 38px;
+    }
+
+    .hobbies-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hobby-card {
+        min-height: 250px;
+    }
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+    .hobbies-message h2 {
+        font-size: 26px;
+    }
+
+}

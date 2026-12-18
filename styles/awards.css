@@ -1,0 +1,240 @@
+
+/* ================================
+   AWARDS PAGE DESIGN
+   File: styles/awards.css
+================================ */
+
+/* GENERAL AWARDS PAGE SETTINGS */
+main {
+    width: 100%;
+    overflow: hidden;
+}
+
+/* ================================
+   AWARDS HERO SECTION
+================================ */
+
+.awards-hero {
+    min-height: 55vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 100px 8% 70px;
+}
+
+.section-label {
+    color: #e05252;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 18px;
+}
+
+.awards-hero h1 {
+    color: #ffffff;
+    font-size: clamp(38px, 6vw, 68px);
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.awards-hero h1 span,
+.section-heading h2 span,
+.awards-message h2 span {
+    color: #e05252;
+}
+
+.awards-description {
+    max-width: 650px;
+    color: #c5b7bd;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* ================================
+   AWARDS SECTIONS
+================================ */
+
+.awards-section {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 55px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    color: #ffffff;
+    font-size: clamp(28px, 4vw, 40px);
+    margin-top: 10px;
+}
+
+/* ================================
+   AWARDS GRID
+================================ */
+
+.awards-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px;
+}
+
+/* ================================
+   INDIVIDUAL AWARD CARD
+================================ */
+
+.award-card {
+    position: relative;
+    padding: 35px;
+    background: linear-gradient(
+        145deg,
+        rgba(85, 20, 39, 0.65),
+        rgba(35, 12, 24, 0.9)
+    );
+    border: 1px solid rgba(224, 82, 82, 0.2);
+    border-radius: 18px;
+    transition: 0.3s ease;
+}
+
+/* Card hover effect */
+.award-card:hover {
+    transform: translateY(-8px);
+    border-color: #e05252;
+    box-shadow: 0 12px 35px rgba(180, 30, 60, 0.2);
+}
+
+/* Award emoji */
+.award-icon {
+    font-size: 38px;
+    margin-bottom: 22px;
+}
+
+/* Award category label */
+.award-category {
+    color: #e05252;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+/* Award title */
+.award-card h3 {
+    color: #ffffff;
+    font-size: 21px;
+    line-height: 1.4;
+    margin-bottom: 15px;
+}
+
+/* Award description */
+.award-card > p:not(.award-category) {
+    color: #c5b7bd;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* Award school year or grade level */
+.award-status {
+    display: inline-block;
+    color: #ffffff;
+    background: rgba(224, 82, 82, 0.15);
+    border: 1px solid rgba(224, 82, 82, 0.35);
+    padding: 9px 15px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* ================================
+   CLOSING MESSAGE
+================================ */
+
+.awards-message {
+    max-width: 850px;
+    margin: 80px auto;
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.awards-message h2 {
+    color: #ffffff;
+    font-size: clamp(28px, 4vw, 42px);
+    margin-bottom: 20px;
+}
+
+.awards-message p {
+    color: #c5b7bd;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+/* Back to Home button */
+.back-home-btn {
+    display: inline-block;
+    padding: 13px 25px;
+    background: #a92343;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.back-home-btn:hover {
+    background: #e05252;
+    transform: translateY(-3px);
+}
+
+/* ================================
+   RESPONSIVE DESIGN
+   For tablets and smaller screens
+================================ */
+
+@media (max-width: 900px) {
+
+    .awards-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .awards-section {
+        padding: 45px 6%;
+    }
+
+}
+
+/* ================================
+   MOBILE RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 600px) {
+
+    .awards-hero {
+        min-height: 45vh;
+        padding: 80px 6% 50px;
+    }
+
+    .awards-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .award-card {
+        padding: 28px;
+    }
+
+    .awards-section {
+        padding: 35px 6%;
+    }
+
+    .awards-message {
+        margin: 50px auto;
+    }
+
+}

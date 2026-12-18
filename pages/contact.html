@@ -1,0 +1,233 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | My Location Map</title>
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+    <style>
+        /* General page settings */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #111827;
+            color: white;
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+
+        .description {
+            text-align: center;
+            color: #d1d5db;
+            margin-bottom: 25px;
+        }
+
+        /* Map container */
+        #map {
+            width: 100%;
+            height: 550px;
+            border-radius: 12px;
+            border: 2px solid #374151;
+        }
+
+        /* Back button */
+        .back-button {
+            display: inline-block;
+            margin-bottom: 20px;
+            padding: 10px 18px;
+            background: #2563eb;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        .back-button:hover {
+            background: #1d4ed8;
+        }
+
+        /* Map legend */
+        .map-legend {
+            text-align: center;
+            margin-top: 15px;
+            color: #d1d5db;
+        }
+
+        .blue-dot {
+            display: inline-block;
+            width: 12px;
+            height: 12px;
+            background: #2563eb;
+            border-radius: 50%;
+            margin-right: 6px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Back button -->
+    <a href="home.html" class="back-button">← Back to Home</a>
+
+    <!-- Page heading -->
+    <h1>My Location Map</h1>
+
+    <!-- Page description -->
+    <p class="description">
+        Explore 10 important locations around Manolo Fortich, Bukidnon.
+        Click a marker to see its name.
+    </p>
+
+    <!-- Map display -->
+    <div id="map"></div>
+
+    <!-- Map legend -->
+    <p class="map-legend">
+        <span class="blue-dot"></span>
+        Blue marker = My Home - M. Cabang Street
+    </p>
+
+    <!-- Leaflet JavaScript -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <script>
+
+        // Create the map centered around Tankulan
+        const map = L.map('map').setView([8.3675, 124.8640], 16);
+
+
+        // Load OpenStreetMap
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+            attribution: '&copy; OpenStreetMap contributors'
+        }).addTo(map);
+
+
+        // Store all 10 locations
+        const locations = [
+
+            {
+                name: "1. My Home - M. Cabang Street, Tankulan",
+                lat: 8.3654,
+                lng: 124.8637,
+                isHome: true
+            },
+
+            {
+                name: "2. Northern Bukidnon State College (NBSC)",
+                lat: 8.36071,
+                lng: 124.86942
+            },
+
+            {
+                name: "3. Jollibee Manolo Fortich",
+                lat: 8.3678,
+                lng: 124.8665
+            },
+
+            {
+                name: "4. Immaculate Conception Church",
+                lat: 8.3685,
+                lng: 124.8661
+            },
+
+            {
+                name: "5. Manolo Fortich Police Station",
+                lat: 8.36954,
+                lng: 124.86806
+            },
+
+            {
+                name: "6. Manolo Fortich Fire Station",
+                lat: 8.36935,
+                lng: 124.86795
+            },
+
+            {
+                name: "7. Bukidnon Provincial Hospital",
+                lat: 8.38493,
+                lng: 124.83906
+            },
+
+            {
+                name: "8. Manolo Fortich Municipal Hall",
+                lat: 8.37173,
+                lng: 124.85643
+            },
+
+            {
+                name: "9. Manolo Fortich Public Market",
+                lat: 8.36571,
+                lng: 124.865
+            },
+
+            {
+                name: "10. Manolo Fortich National High School",
+                lat: 8.368645,
+                lng: 124.862542
+            }
+
+        ];
+
+
+        // Create a custom blue marker for the home location
+        const homeIcon = L.icon({
+
+            iconUrl: 'https://raw.githubusercontent.com/pointhi/leaflet-color-markers/master/img/marker-icon-blue.png',
+
+            shadowUrl: 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/images/marker-shadow.png',
+
+            iconSize: [25, 41],
+            iconAnchor: [12, 41],
+            popupAnchor: [1, -34],
+            shadowSize: [41, 41]
+        });
+
+
+        // Add all location markers to the map
+        locations.forEach(function(location) {
+
+            let marker;
+
+            // Use the blue marker for home
+            if (location.isHome) {
+
+                marker = L.marker(
+                    [location.lat, location.lng],
+                    { icon: homeIcon }
+                );
+
+            } else {
+
+                // Use the default marker for the other locations
+                marker = L.marker([
+                    location.lat,
+                    location.lng
+                ]);
+
+            }
+
+            // Add the marker and show its name when clicked
+            marker
+                .addTo(map)
+                .bindPopup("<b>" + location.name + "</b>");
+
+        });
+
+    </script>
+
+</body>
+</html>

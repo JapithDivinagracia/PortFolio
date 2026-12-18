@@ -1,0 +1,77 @@
+
+[
+    {
+        "name": "Home Area",
+        "title": "My Home Area",
+        "lat": 8.3688,
+        "lng": 124.8641
+    },
+    {
+        "name": "Northern Bukidnon State College",
+        "title": "NBSC",
+        "lat": 8.36071,
+        "lng": 124.86942
+    },
+    {
+        "name": "Jollibee Manolo Fortich",
+        "title": "Jollibee",
+        "lat": 8.3678,
+        "lng": 124.8665
+    },
+    {
+        "name": "Immaculate Conception Church",
+        "title": "Church",
+        "lat": 8.3685,
+        "lng": 124.8661
+    },
+    {
+        "name": "Manolo Fortich Municipal Police Station",
+        "title": "Police Station",
+        "lat": 8.36954,
+        "lng": 124.86806
+    },
+    {
+        "name": "Manolo Fortich Fire Station",
+        "title": "Fire Station",
+        "lat": 8.36935,
+        "lng": 124.86795
+    },
+    {
+        "name": "Bukidnon Provincial Hospital",
+        "title": "Hospital",
+        "lat": 8.38493,
+        "lng": 124.83906
+    },
+    {
+        "name": "Manolo Fortich Municipal Hall",
+        "title": "Municipal Hall",
+        "lat": 8.37173,
+        "lng": 124.85643
+    },
+    {
+        "name": "Manolo Fortich Public Market",
+        "title": "Public Market",
+        "lat": 8.36571,
+        "lng": 124.865
+    },
+    {
+        "name": "Manolo Fortich National High School",
+        "title": "MFNHS",
+        "lat": 8.368645,
+        "lng": 124.862542
+    },
+    {
+        "name": "Student Welfare and Development Center",
+        "title": "SWDC",
+        "lat": 8.360176,
+        "lng": 124.867541,
+        "img": "https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExaGZpa204MWN5enlicWY3eGd3cG1mb3hheDA0MTdqbGZjMm1kOGJ5cyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/d2lcHJTG5Tscg/giphy.webp"
+    },
+    {
+        "name": "NBSC Covered Court",
+        "title": "NBSC CC",
+        "lat": 8.359992,
+        "lng": 124.868861,
+        "img": "https://davaotoday.com/wp-content/uploads/2026/06/577511005_122105022579082826_7445461519910680124_n.jpg"
+    }
+]

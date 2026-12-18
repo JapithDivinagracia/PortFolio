@@ -1,0 +1,328 @@
+
+/* ==========================================
+   JCD PERSONAL PORTFOLIO
+   SOCIALS PAGE DESIGN
+   File: styles/contact.css
+========================================== */
+
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: #4b0712;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+/* ==========================================
+   NAVIGATION BAR
+========================================== */
+
+.socials-header {
+    position: relative;
+    z-index: 10;
+    width: 100%;
+    background: rgba(65, 5, 15, 0.96);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.socials-nav {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 22px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.logo span {
+    color: #ff526f;
+}
+
+.socials-nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 28px;
+}
+
+.socials-nav-links a {
+    color: #dddddd;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s ease;
+}
+
+.socials-nav-links a:hover,
+.socials-nav-links a.active {
+    color: #ff526f;
+}
+
+/* ==========================================
+   MAIN CONTAINER
+========================================== */
+
+.socials-container {
+    position: relative;
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 100px 6% 80px;
+}
+
+/* ==========================================
+   INTRODUCTION SECTION
+========================================== */
+
+.socials-intro {
+    text-align: center;
+    max-width: 720px;
+    margin: 0 auto 65px;
+}
+
+.section-label {
+    color: #ff8094;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 4px;
+    margin-bottom: 18px;
+}
+
+.socials-intro h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    font-weight: 800;
+    margin-bottom: 20px;
+    line-height: 1.15;
+}
+
+.socials-intro h1 span {
+    color: #ff526f;
+}
+
+.socials-intro > p:last-child {
+    color: #e0c9ce;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* ==========================================
+   SOCIAL MEDIA GRID
+========================================== */
+
+.socials-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    align-items: stretch;
+}
+
+/* ==========================================
+   SOCIAL MEDIA CARDS
+========================================== */
+
+.socials-card {
+    min-width: 0;
+    min-height: 235px;
+    padding: 35px 22px;
+    background: linear-gradient(
+        145deg,
+        #710d20,
+        #510817
+    );
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 18px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+    text-decoration: none;
+    color: #ffffff;
+
+    transition: transform 0.3s ease,
+                background 0.3s ease,
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* Card hover animation */
+.socials-card:hover {
+    transform: translateY(-8px);
+    background: linear-gradient(
+        145deg,
+        #850e27,
+        #650b20
+    );
+    border-color: #ff526f;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* ==========================================
+   SOCIAL MEDIA ICONS
+========================================== */
+
+.socials-icon {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #a71936;
+    border-radius: 50%;
+
+    color: #ffffff;
+    font-size: 27px;
+    font-weight: bold;
+
+    margin-bottom: 20px;
+    transition: 0.3s ease;
+}
+
+.socials-card:hover .socials-icon {
+    background: #ff526f;
+    transform: scale(1.08);
+}
+
+/* ==========================================
+   SOCIAL MEDIA TEXT
+========================================== */
+
+.socials-card h2 {
+    color: #ffffff;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.socials-card p {
+    color: #e5cbd1;
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 18px;
+    overflow-wrap: anywhere;
+}
+
+.socials-card span {
+    color: #ff8094;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* ==========================================
+   BACK TO HOME BUTTON
+========================================== */
+
+.socials-back-home {
+    text-align: center;
+    margin-top: 65px;
+}
+
+.socials-back-home a {
+    display: inline-block;
+    padding: 14px 28px;
+
+    background: #a71936;
+    color: #ffffff;
+
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: 0.3s ease;
+}
+
+.socials-back-home a:hover {
+    background: #ff526f;
+    transform: translateY(-3px);
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+.socials-footer {
+    width: 100%;
+    padding: 25px 15px;
+    background: #39040d;
+
+    text-align: center;
+    color: #d8bfc4;
+    font-size: 13px;
+}
+
+/* ==========================================
+   TABLET RESPONSIVENESS
+========================================== */
+
+@media (max-width: 900px) {
+
+    .socials-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .socials-container {
+        padding: 80px 6% 65px;
+    }
+
+}
+
+/* ==========================================
+   MOBILE RESPONSIVENESS
+========================================== */
+
+@media (max-width: 600px) {
+
+    .socials-nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .socials-nav-links {
+        gap: 16px;
+    }
+
+    .socials-nav-links a {
+        font-size: 13px;
+    }
+
+    .socials-container {
+        padding: 65px 6% 50px;
+    }
+
+    .socials-intro {
+        margin-bottom: 45px;
+    }
+
+    .socials-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .socials-card {
+        min-height: 210px;
+        padding: 28px 20px;
+    }
+
+    .socials-back-home {
+        margin-top: 45px;
+    }
+
+}

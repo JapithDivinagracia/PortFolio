@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>JCD — My Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Portfolio CSS -->
+    <link rel="stylesheet" href="../styles/portfolio.css">
+</head>
+<body>
+
+    <!-- Background glow effects -->
+    <div class="glow glow-one"></div>
+    <div class="glow glow-two"></div>
+
+    <main class="portfolio-container">
+
+        <!-- Portfolio heading -->
+        <header class="portfolio-header">
+            <span class="section-label">MY COLLECTION</span>
+            <h1>My <span>Projects.</span></h1>
+            <p>A collection of my academic projects, activities, and programming journey.</p>
+        </header>
+
+        <!-- Main project folders -->
+        <section class="folder-container">
+
+            <button class="folder-card" data-project="IT24A">
+                <span class="folder-icon">📁</span>
+                <span class="folder-info">
+                    <span class="folder-category">PROJECT DIRECTORY</span>
+                    <strong>IT24A</strong>
+                    <span class="folder-description">Information Technology Projects</span>
+                </span>
+                <span class="folder-toggle">+</span>
+            </button>
+
+            <button class="folder-card" data-project="IT21A">
+                <span class="folder-icon">📁</span>
+                <span class="folder-info">
+                    <span class="folder-category">PROJECT DIRECTORY</span>
+                    <strong>IT21A</strong>
+                    <span class="folder-description">Information Technology Projects</span>
+                </span>
+                <span class="folder-toggle">+</span>
+            </button>
+
+            <button class="folder-card" data-project="IT20A">
+                <span class="folder-icon">📁</span>
+                <span class="folder-info">
+                    <span class="folder-category">PROJECT DIRECTORY</span>
+                    <strong>IT20A</strong>
+                    <span class="folder-description">Information Technology Projects</span>
+                </span>
+                <span class="folder-toggle">+</span>
+            </button>
+
+        </section>
+
+        <!-- Expanded repository contents -->
+        <section id="folder-display" class="folder-display" hidden>
+
+            <div class="folder-display-header">
+                <div>
+                    <span class="section-label">PROJECT DIRECTORY</span>
+                    <h2 id="folder-name"></h2>
+                </div>
+
+                <button id="close-folder" class="close-button" aria-label="Close folder">×</button>
+            </div>
+
+            <!-- Folder and file list -->
+            <div id="file-explorer" class="file-explorer"></div>
+
+            <!-- Source code viewer -->
+            <div id="code-viewer" class="code-viewer" hidden>
+
+                <div class="code-header">
+                    <div>
+                        <span class="section-label">SOURCE CODE</span>
+                        <h3 id="selected-file">No file selected</h3>
+                    </div>
+
+                    <div class="code-actions">
+                        <button id="copy-code" class="action-button">Copy</button>
+                        <button id="download-code" class="action-button">Download</button>
+                    </div>
+                </div>
+
+                <pre><code id="code-display"></code></pre>
+
+                <p id="code-status" class="code-status"></p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Portfolio JavaScript -->
+    <script src="../scripts/portfolio.js"></script>
+
+</body>
+</html>
